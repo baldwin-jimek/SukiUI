@@ -2,8 +2,8 @@
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
-    <AvaloniaVersion>12.2.0</AvaloniaVersion>
-    <DockVersion>12.1.0.1</DockVersion>
+    <AvaloniaVersion>12.2.2</AvaloniaVersion>
+    <DockVersion>12.2.0</DockVersion>
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="Avalonia" Version="$(AvaloniaVersion)" />
